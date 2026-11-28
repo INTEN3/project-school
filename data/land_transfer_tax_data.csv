@@ -1,0 +1,5 @@
+case_id,property_value,province,location,expected_provincial_tax,expect_municipal_tax,expected_min_total
+LTT_01_ON_OUTSIDE_TORONTO,500000,Ontario,Outside Toronto,6475,False,6475
+LTT_02_ON_TORONTO,500000,Ontario,Toronto,6475,True,12950
+LTT_03_ON_750K_OUTSIDE,750000,Ontario,Outside Toronto,11475,False,11475
+LTT_04_BC_500K,500000,British Columbia,N/A,8000,False,8000

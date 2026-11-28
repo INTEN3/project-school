@@ -1,0 +1,5 @@
+case_id,home_price,down_payment,interest_rate,amortization_years,expected_cmhc,expected_total_mortgage,expected_monthly_payment
+MORT_01_20PCT_UNINSURED,500000,100000,5.0,25,0,400000,2326
+MORT_02_10PCT_INSURED,500000,50000,5.0,25,13950,463950,2698
+MORT_03_5PCT_INSURED,500000,25000,5.0,25,19000,494000,2873
+MORT_04_750K_20PCT,750000,150000,5.0,25,0,600000,3490
